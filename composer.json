@@ -1,0 +1,30 @@
+{
+    "name": "tomaskemok/custom-nova-dependent-filter",
+    "description": "Filtro dependiente y searchable para Laravel Nova con soporte para múltiples dependencias.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Tomás Kemok",
+            "email": "your_email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "laravel/nova": ">=4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tomaskemok\\DependentSearchableFilter\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tomaskemok\\DependentSearchableFilter\\DependentSearchableFilterServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
