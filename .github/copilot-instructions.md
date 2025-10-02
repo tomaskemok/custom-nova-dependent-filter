@@ -1,0 +1,8 @@
+- [x] Clarify Project Requirements: Paquete Laravel Nova, filtro dependiente, searchable, soporte múltiples dependencias.
+- [x] Scaffold the Project: Estructura creada con archivos principales PHP y Vue.
+- [ ] Customize the Project: Falta integración con Nova y ejemplo de uso.
+- [ ] Install Required Extensions: No aplica.
+- [ ] Compile the Project: Falta compilar assets JS y probar en Nova.
+- [ ] Create and Run Task: No aplica.
+- [ ] Launch the Project: Falta ejemplo de integración en recurso Nova.
+- [ ] Ensure Documentation is Complete: README.md creado, falta ejemplo de uso avanzado.
